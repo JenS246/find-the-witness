@@ -3,5 +3,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/find-the-witness/",
+  base: './', // works at any address (see AGENTS.md)
 });

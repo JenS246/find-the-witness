@@ -153,7 +153,7 @@ export function App({ random = Math.random }) {
                       style={{
                         "--portrait-x": `${((candidate.portrait - 1) % 4) * 33.333}%`,
                         "--portrait-y": `${Math.floor((candidate.portrait - 1) / 4) * 50}%`,
-                        "--atlas": `url(${import.meta.env.BASE_URL}portrait-atlas.png)`,
+                        "--atlas": `url(${new URL("portrait-atlas.png", document.baseURI).href})`,
                       }}
                     />
                     <span className="person-name">{candidate.name}</span>

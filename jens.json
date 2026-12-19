@@ -1,0 +1,6 @@
+{
+  "title": "Find the Witness",
+  "description": "Use three clues to find the matching witness.",
+  "build": "npm ci && npm run build",
+  "public": "dist"
+}

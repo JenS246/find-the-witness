@@ -37,9 +37,9 @@ The test suite covers puzzle uniqueness, incorrect and correct feedback, keyboar
 
 ## Deployment
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` tests and builds the site on every push to `main`, then deploys `dist` to GitHub Pages. In the repository settings, set **Pages > Source** to **GitHub Actions**.
+`jens publish find-the-witness` builds the site and puts it live. All links inside are relative, so it works at whatever address it is given (`jens address find-the-witness`). The older copy at GitHub Pages is frozen: it stays online for links shared before the move, and its workflow is switched off on purpose.
 
-Production site: https://jens246.github.io/find-the-witness/
+Production site: https://jens.games/find-the-witness/
 
 Repository: https://github.com/JenS246/find-the-witness
 
